@@ -35,6 +35,9 @@ Makefile*
 # Qt unit tests
 target_wrapper.*
 
+# build dir
+/build
+
 # QtCreator
 *.autosave
 
