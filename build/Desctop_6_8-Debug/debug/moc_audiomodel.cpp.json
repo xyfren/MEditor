@@ -1,0 +1,291 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                }
+            ],
+            "className": "AudioModel",
+            "lineNumber": 16,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 11,
+                    "name": "play",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "name": "pause",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "name": "stop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "time",
+                            "type": "qint64"
+                        },
+                        {
+                            "name": "ch",
+                            "type": "short"
+                        }
+                    ],
+                    "index": 14,
+                    "name": "getAmplitudePoint",
+                    "returnType": "float"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "sliderValue",
+                            "type": "qint64"
+                        }
+                    ],
+                    "index": 15,
+                    "name": "handleSliderMoved",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "startPosition",
+                            "type": "qint64"
+                        },
+                        {
+                            "name": "endPosition",
+                            "type": "qint64"
+                        },
+                        {
+                            "name": "format",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 16,
+                    "name": "saveSelectionAs",
+                    "returnType": "int"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "filePath",
+                    "notify": "filePathChanged",
+                    "read": "filePath",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "write": "setFilePath"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "name": "waveform",
+                    "notify": "waveformChanged",
+                    "read": "waveform",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QMap<qint64,QVarLengthArray<float,8>>",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "name": "isPlaying",
+                    "notify": "isPlayingChanged",
+                    "read": "isPlaying",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "name": "playbackState",
+                    "notify": "playbackStateChanged",
+                    "read": "playbackState",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "name": "position",
+                    "notify": "positionChanged",
+                    "read": "position",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qint64",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "AudioModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "filePathChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "duration",
+                            "type": "qint64"
+                        },
+                        {
+                            "name": "samples",
+                            "type": "qint64"
+                        },
+                        {
+                            "name": "channels",
+                            "type": "short"
+                        }
+                    ],
+                    "index": 1,
+                    "name": "waveformChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "playing",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "name": "isPlayingChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "playbackState",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "name": "playbackStateChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "qint64"
+                        }
+                    ],
+                    "index": 4,
+                    "name": "positionChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 5,
+                    "name": "handleBufferReady",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "name": "handleFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "error",
+                            "type": "QAudioDecoder::Error"
+                        }
+                    ],
+                    "index": 7,
+                    "name": "handleError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "playing",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 8,
+                    "name": "handlePlaying",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "playbackState",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "name": "handlePlaybackState",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "qint64"
+                        }
+                    ],
+                    "index": 10,
+                    "name": "handlePosition",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "audiomodel.h",
+    "outputRevision": 68
+}

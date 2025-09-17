@@ -1,0 +1,16 @@
+﻿  brhist.c
+  console.c
+  get_audio.c
+  gpkplotting.c
+C:\Users\mikha\Documents\Qt\MEditor\lame\frontend\gpkplotting.h(25,10): error C1083: Не удается открыть файл включение: gtk/gtk.h: No such file or directory,
+  (компиляция исходного файла "../frontend/gpkplotting.c")
+  
+  gtkanal.c
+C:\Users\mikha\Documents\Qt\MEditor\lame\frontend\gtkanal.c(28,10): error C1083: Не удается открыть файл включение: gtk/gtk.h: No such file or directory,
+  lametime.c
+  main.c
+  mp3x.c
+C:\Users\mikha\Documents\Qt\MEditor\lame\frontend\mp3x.c(13,10): error C1083: Не удается открыть файл включение: gtk/gtk.h: No such file or directory,
+  parse.c
+  timestatus.c
+  Создание кода...

@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>FileDropArea.qml</file>
+        <file>AudioWaveView.qml</file>
+        <file>Editor.qml</file>
+        <file>AppWindow.qml</file>
+        <file>ControlMenu.qml</file>
+        <file>SelectionField.qml</file>
+        <file>EditorContextMenu.qml</file>
+        <file>SaveDialogWindow.qml</file>
+        <file>pathchecker.cpp</file>
+        <file>pathchecker.h</file>
+        <file>LoadingOverlay.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,137 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1392,5): warning MSB8012: TargetPath(C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\app mp3rtp.exe) не соответствует значению свойства выходного файла (C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\mp3rtp.exe) для Linker. Это может привести к неправильной сборке проекта. Чтобы исправить это, убедитесь, что значения свойств $(OutDir), $(TargetName) и $(TargetExt) соответствуют значению, указанному в %(Link.OutputFile).
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1394,5): warning MSB8012: TargetName(app mp3rtp) не соответствует значению свойства выходного файла (mp3rtp) для Linker. Это может привести к неправильной сборке проекта. Чтобы исправить это, убедитесь, что значения свойств $(OutDir), $(TargetName) и $(TargetExt) соответствуют значению, указанному в %(Link.OutputFile).
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_out_samplerate в функции _progress_line.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_get_out_samplerate.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_framesize в функции _progress_line.
+get_audio.obj : error LNK2001: неразрешенный внешний символ _lame_get_framesize.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_get_framesize.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_totalframes в функции _brhist_disp.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_get_totalframes.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_bitrate_hist в функции _brhist_disp.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_bitrate_kbps в функции _brhist_init.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_stereo_mode_hist в функции _brhist_disp.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_bitrate_stereo_mode_hist в функции _brhist_disp.
+brhist.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_block_type_hist в функции _brhist_disp.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_num_samples в функции _init_infile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_num_samples в функции _get_audio_common.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_in_samplerate в функции _set_input_samplerate.
+parse.obj : error LNK2001: неразрешенный внешний символ _lame_set_in_samplerate.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_in_samplerate в функции _open_mpeg_file.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_num_channels в функции _set_input_num_channels.
+parse.obj : error LNK2001: неразрешенный внешний символ _lame_set_num_channels.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_num_channels в функции _get_audio_common.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_encoder_delay в функции _setSkipStartAndEnd.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_decode_init в функции _lame_decode_initfile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_decode_exit в функции _close_infile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_set_errorf в функции _lame_decode_initfile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_set_debugf в функции _lame_decode_initfile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_set_msgf в функции _lame_decode_initfile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_decode1_headers в функции _lame_decode_fromfile.
+get_audio.obj : error LNK2019: ссылка на неразрешенный внешний символ _hip_decode1_headersB в функции _lame_decode_initfile.
+main.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_init в функции _c_main.
+main.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_close в функции _c_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_errorf в функции _lame_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_debugf в функции _lame_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_msgf в функции _lame_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_init_params в функции _lame_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_print_config в функции _lame_main.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_print_config.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_encode_buffer_int в функции _lame_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_encode_flush в функции _lame_main.
+mp3rtp.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_mp3_tags_fid в функции _lame_main.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_scale в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_scale_left в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_scale_right в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_out_samplerate в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_bWriteVbrTag в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_bWriteVbrTag в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_decode_only в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_decode_only в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_quality в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_mode в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_mode в функции _parse_args_.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_get_mode.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_force_ms в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_free_format в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_free_format в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_findReplayGain в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_decode_on_the_fly в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_brate в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_brate в функции _parse_args_.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_get_brate.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_compression_ratio в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_preset в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_asm_optimizations в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_copyright в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_original в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_error_protection в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_strict_ISO в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_disable_reservoir в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_quant_comp в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_quant_comp_short в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_experimentalY в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_experimentalZ в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_exp_nspsytune в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_exp_nspsytune в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_msfix в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_VBR в функции _parse_args_.
+timestatus.obj : error LNK2001: неразрешенный внешний символ _lame_get_VBR.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR_q в функции _presets_set.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_VBR_q в функции _long_help.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR_quality в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR_mean_bitrate_kbps в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR_min_bitrate_kbps в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR_max_bitrate_kbps в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_VBR_hard_min в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_lowpassfreq в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_lowpasswidth в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_highpassfreq в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_highpasswidth в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_ATHonly в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_ATHshort в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_noATH в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_ATHtype в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_ATHlower в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_athaa_type в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_athaa_sensitivity в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_useTemporal в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_interChRatio в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_no_short_blocks в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_force_short_blocks в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_set_emphasis в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _get_lame_version в функции _lame_version_print.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _get_lame_url в функции _lame_version_print.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _get_lame_os_bitness в функции _lame_version_print.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_genre_list в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_init в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_add_v2 в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_v1_only в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_v2_only в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_space_v1 в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_pad_v2 в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_pad в функции _parse_args_.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_title в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_artist в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_album в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_year в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_comment в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_track в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_genre в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_fieldvalue в функции _set_id3tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_albumart в функции _set_id3_albumart.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_fieldvalue_utf16 в функции _set_id3v2tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_textinfo_utf16 в функции _set_id3v2tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _id3tag_set_comment_utf16 в функции _set_id3v2tag.
+parse.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_bitrate в функции _display_bitrate.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_quality в функции _encoder_progress_begin.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_force_ms в функции _encoder_progress_begin.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_compression_ratio в функции _encoder_progress_begin.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_VBR_quality в функции _encoder_progress_begin.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_VBR_mean_bitrate_kbps в функции _encoder_progress_begin.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_VBR_min_bitrate_kbps в функции _brhist_init_package.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_VBR_max_bitrate_kbps в функции _brhist_init_package.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_version в функции _encoder_progress_begin.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_get_frameNum в функции _encoder_progress.
+timestatus.obj : error LNK2019: ссылка на неразрешенный внешний символ _lame_print_internals в функции _encoder_progress_begin.
+C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\mp3rtp.exe : fatal error LNK1120: неразрешенных внешних элементов: 124

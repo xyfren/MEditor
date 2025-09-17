@@ -1,0 +1,12 @@
+﻿  Performing Custom Build Step on configMS
+  Скопировано файлов:         1.
+  common.c
+  dct64_i386.c
+  decode_i386.c
+  interface.c
+  layer1.c
+  layer2.c
+  layer3.c
+  tabinit.c
+  Создание кода...
+  vc9_mpglib.vcxproj -> C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\libmpghip-static.lib

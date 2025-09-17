@@ -1,0 +1,444 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+ <html xmlns:msxsl="urn:schemas-microsoft-com:xslt"><head><meta content="en-us" http-equiv="Content-Language" /><meta content="text/html; charset=utf-16" http-equiv="Content-Type" /><title _locID="ConversionReport0">
+          Отчет о переносе
+        </title><style> 
+                    /* Body style, for the entire document */
+                    body
+                    {
+                        background: #F3F3F4;
+                        color: #1E1E1F;
+                        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                        padding: 0;
+                        margin: 0;
+                    }
+
+                    /* Header1 style, used for the main title */
+                    h1
+                    {
+                        padding: 10px 0px 10px 10px;
+                        font-size: 21pt;
+                        background-color: #E2E2E2;
+                        border-bottom: 1px #C1C1C2 solid; 
+                        color: #201F20;
+                        margin: 0;
+                        font-weight: normal;
+                    }
+
+                    /* Header2 style, used for "Overview" and other sections */
+                    h2
+                    {
+                        font-size: 18pt;
+                        font-weight: normal;
+                        padding: 15px 0 5px 0;
+                        margin: 0;
+                    }
+
+                    /* Header3 style, used for sub-sections, such as project name */
+                    h3
+                    {
+                        font-weight: normal;
+                        font-size: 15pt;
+                        margin: 0;
+                        padding: 15px 0 5px 0;
+                        background-color: transparent;
+                    }
+
+                    /* Color all hyperlinks one color */
+                    a
+                    {
+                        color: #1382CE;
+                    }
+
+                    /* Table styles */ 
+                    table
+                    {
+                        border-spacing: 0 0;
+                        border-collapse: collapse;
+                        font-size: 10pt;
+                    }
+
+                    table th
+                    {
+                        background: #E7E7E8;
+                        text-align: left;
+                        text-decoration: none;
+                        font-weight: normal;
+                        padding: 3px 6px 3px 6px;
+                    }
+
+                    table td
+                    {
+                        vertical-align: top;
+                        padding: 3px 6px 5px 5px;
+                        margin: 0px;
+                        border: 1px solid #E7E7E8;
+                        background: #F7F7F8;
+                    }
+
+                    /* Local link is a style for hyperlinks that link to file:/// content, there are lots so color them as 'normal' text until the user mouse overs */
+                    .localLink
+                    {
+                        color: #1E1E1F;
+                        background: #EEEEED;
+                        text-decoration: none;
+                    }
+
+                    .localLink:hover
+                    {
+                        color: #1382CE;
+                        background: #FFFF99;
+                        text-decoration: none;
+                    }
+
+                    /* Center text, used in the over views cells that contain message level counts */ 
+                    .textCentered
+                    {
+                        text-align: center;
+                    }
+
+                    /* The message cells in message tables should take up all avaliable space */
+                    .messageCell
+                    {
+                        width: 100%;
+                    }
+
+                    /* Padding around the content after the h1 */ 
+                    #content 
+                    {
+	                    padding: 0px 12px 12px 12px; 
+                    }
+
+                    /* The overview table expands to width, with a max width of 97% */ 
+                    #overview table
+                    {
+                        width: auto;
+                        max-width: 75%; 
+                    }
+
+                    /* The messages tables are always 97% width */
+                    #messages table
+                    {
+                        width: 97%;
+                    }
+
+                    /* All Icons */
+                    .IconSuccessEncoded, .IconInfoEncoded, .IconWarningEncoded, .IconErrorEncoded
+                    {
+                        min-width:18px;
+                        min-height:18px; 
+                        background-repeat:no-repeat;
+                        background-position:center;
+                    }
+
+                    /* Success icon encoded */
+                    .IconSuccessEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconSuccess#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABcElEQVR4Xq2TsUsCURzHv15g8ZJcBWlyiYYgCIWcb9DFRRwMW5TA2c0/QEFwFkxxUQdxVlBwCYWOi6IhWgQhBLHJUCkhLr/BW8S7gvrAg+N+v8/v+x68Z8MGy+XSCyABQAXgBgHGALoASkIIDWSLeLBetdHryMjd5IxQPWT4rn1c/P7+xxp72Cs9m5SZ0Bq2vPnbPFafK2zDvmNHypdC0BPkLlQhxJsCAhQoZwdZU5mwxh720qGo8MzTxTTKZDPCx2HoVzp6lz0Q9tKhyx0kGs8Ny+TkWRKk8lCROwEduhyg9l/6lunOPSfmH3NUH6uQ0KHLAe7JYvJjevm+DAMGJHToKtigE+vwvIidxLamb8IBY9e+C5LiXREkfho3TSd06HJA13/oh6T51MTsfQbHrsMynQ5dDihFjiK8JJAU9AKIWTp76dCVN7HWHrajmUEGvyF9nkbAE6gLIS7kTUyuf2gscLoJrElZo/Mvj+nPz/kLTmfnEwP3tB0AAAAASUVORK5CYII=);
+                    }
+
+                    /* Information icon encoded */
+                    .IconInfoEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconInformation#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABHElEQVR4Xs2TsUoDQRRF7wwoziokjZUKadInhdhukR9YP8DMX1hYW+QvdsXa/QHBbcXC7W0CamWTQnclFutceIQJwwaWNLlwm5k5d94M76mmaeCrrmsLYOocY12FcxZFUeozCqKqqgYA8uevv1H6VuPxcwlfk5N92KHBxfFeCSAxxswlYAW/Xr989x/mv9gkhtyMDhcAxgzRsp7flj8B/HF1RsMXq+NZMkopaHe7lbKxQUEIGbKsYNoGn969060hZBkQex/W8oRQwsQaW2o3Ago2SVcJUzAgY3N0lTCZZm+zPS8HB51gMmS1DEYyOz9acKO1D8JWTlafKIMxdhvlfdyT94Vv5h7P8Ky7nQzACmhvKq3zk3PjW9asz9D/1oigecsioooAAAAASUVORK5CYII=);
+                    }
+
+                    /* Warning icon encoded */
+                    .IconWarningEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconWarning#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAx0lEQVR4XpWSMQ7CMAxFf4xAyBMLCxMrO8dhaBcuwdCJS3RJBw7SA/QGTCxdWJgiQYWKXJWKIXHIlyw5lqr34tQgEOdcBsCOx5yZK3hCCKdYXneQkh4pEfqzLfu+wVDSyyzFoJjfz9NB+pAF+eizx2Vruts0k15mPgvS6GYvpVtQhB61IB/dk6AF6fS4Ben0uIX5odtFe8Q/eW1KvFeH4e8khT6+gm5B+t3juyDt7n0jpe+CANTd+oTUjN/U3yVaABnSUjFz/gFq44JaVSCXeQAAAABJRU5ErkJggg==);
+                    }
+
+                    /* Error icon encoded */
+                    .IconErrorEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconError#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABQElEQVR4XqWTvUoEQRCE6wYPZUA80AfwAQz23uCMjA7MDRQEIzPBVEyNTQUFIw00vcQTTMzuAh/AxEQQT8HF/3G/oGGnEUGuoNnd6qoZuqltyKEsyzVJq5I6rnUp6SjGeGhESikzzlc1eL7opfuVbrqbU1Zw9NCgtQMaZpY0eNnaaL2fHusvTK5vKu7sjSS1Y4y3QUA6K3e3Mau5UFDyMP7tYF9o8cAHZv68vipoIJg971PZIZ5HiwdvYGGvFVFHmGmZ2MxwmQYPXubPl9Up0tfoMQGetXd6mRbvhBw+boZ6WF7Mbv1+GsHRk0fQmPAH1GfmZirbCfDJ61tw3Px8/8pZsPAG4jlVhcPgZ7adwNWBB68lkRQWFiTgFlbnLY3DGGM7izIJIyT/jjIvEJw6fdJTc6krDzh6aMwMP9bvDH4ADSsa9uSWVJkAAAAASUVORK5CYII=);
+                    }
+                 </style><script type="text/javascript" language="javascript"> 
+          
+            // Startup 
+            // Hook up the the loaded event for the document/window, to linkify the document content
+            var startupFunction = function() { linkifyElement("messages"); };
+            
+            if(window.attachEvent)
+            {
+              window.attachEvent('onload', startupFunction);
+            }
+            else if (window.addEventListener) 
+            {
+              window.addEventListener('load', startupFunction, false);
+            }
+            else 
+            {
+              document.addEventListener('load', startupFunction, false);
+            } 
+            
+            // Toggles the visibility of table rows with the specified name 
+            function toggleTableRowsByName(name)
+            {
+               var allRows = document.getElementsByTagName('tr');
+               for (i=0; i < allRows.length; i++)
+               {
+                  var currentName = allRows[i].getAttribute('name');
+                  if(!!currentName && currentName.indexOf(name) == 0)
+                  {
+                      var isVisible = allRows[i].style.display == ''; 
+                      isVisible ? allRows[i].style.display = 'none' : allRows[i].style.display = '';
+                  }
+               }
+            }
+            
+            function scrollToFirstVisibleRow(name) 
+            {
+               var allRows = document.getElementsByTagName('tr');
+               for (i=0; i < allRows.length; i++)
+               {
+                  var currentName = allRows[i].getAttribute('name');
+                  var isVisible = allRows[i].style.display == ''; 
+                  if(!!currentName && currentName.indexOf(name) == 0 && isVisible)
+                  {
+                     allRows[i].scrollIntoView(true); 
+                     return true; 
+                  }
+               }
+               
+               return false;
+            }
+            
+            // Linkifies the specified text content, replaces candidate links with html links 
+            function linkify(text)
+            {
+                 if(!text || 0 === text.length)
+                 {
+                     return text; 
+                 }
+
+                 // Find http, https and ftp links and replace them with hyper links 
+                 var urlLink = /(http|https|ftp)\:\/\/[a-zA-Z0-9\-\.]+(:[a-zA-Z0-9]*)?\/?([a-zA-Z0-9\-\._\?\,\/\\\+&%\$#\=~;\{\}])*/gi;
+                 
+                 return text.replace(urlLink, '<a href="$&">$&</a>') ;
+            }
+            
+            // Linkifies the specified element by ID
+            function linkifyElement(id)
+            {
+                var element = document.getElementById(id);
+                if(!!element)
+                {
+                  element.innerHTML = linkify(element.innerHTML); 
+                }
+            }
+            
+            function ToggleMessageVisibility(projectName)
+            {
+              if(!projectName || 0 === projectName.length)
+              {
+                return; 
+              }
+              
+              toggleTableRowsByName("MessageRowClass" + projectName);
+              toggleTableRowsByName('MessageRowHeaderShow' + projectName);
+              toggleTableRowsByName('MessageRowHeaderHide' + projectName); 
+            }
+            
+            function ScrollToFirstVisibleMessage(projectName)
+            {
+              if(!projectName || 0 === projectName.length)
+              {
+                return; 
+              }
+              
+              // First try the 'Show messages' row
+              if(!scrollToFirstVisibleRow('MessageRowHeaderShow' + projectName))
+              {
+                // Failed to find a visible row for 'Show messages', try an actual message row 
+                scrollToFirstVisibleRow('MessageRowClass' + projectName); 
+              }
+            }
+           </script></head><body><h1 _locID="ConversionReport">
+          Отчет о миграции - </h1><div id="content"><h2 _locID="OverviewTitle">Обзор</h2><div id="overview"><table><tr><th></th><th _locID="ProjectTableHeader">Проект</th><th _locID="PathTableHeader">Путь</th><th _locID="ErrorsTableHeader">Ошибки</th><th _locID="WarningsTableHeader">Предупреждения</th><th _locID="MessagesTableHeader">Сообщения</th></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#vc9_libmp3lame">vc9_libmp3lame</a></strong></td><td>vc9_libmp3lame.vcproj</td><td class="textCentered"><a href="#vc9_libmp3lameError">2</a></td><td class="textCentered"><a href="#vc9_libmp3lameWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('vc9_libmp3lame'); return false;">2</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#vc9_libmp3lame_dll">vc9_libmp3lame_dll</a></strong></td><td>vc9_libmp3lame_dll.vcproj</td><td class="textCentered"><a href="#vc9_libmp3lame_dllError">2</a></td><td class="textCentered"><a href="#vc9_libmp3lame_dllWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('vc9_libmp3lame_dll'); return false;">2</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcproj">..\vc_solution\vc9_libmp3lame.vcproj</a></strong></td><td></td><td class="textCentered"><a href="#C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcprojError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcproj">..\vc_solution\vc9_libmp3lame_dll.vcproj</a></strong></td><td></td><td class="textCentered"><a href="#C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcprojError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#vc9_lame_mp3rtp">vc9_lame_mp3rtp</a></strong></td><td>vc9_lame_mp3rtp.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#vc9_lame_mp3rtpWarning">9</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('vc9_lame_mp3rtp'); return false;">18</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#vc9_lame_mp3x">vc9_lame_mp3x</a></strong></td><td>vc9_lame_mp3x.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#vc9_lame_mp3xWarning">9</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('vc9_lame_mp3x'); return false;">18</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#vc9_lame_lame">vc9_lame_lame</a></strong></td><td>vc9_lame_lame.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#vc9_lame_lameWarning">17</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('vc9_lame_lame'); return false;">18</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#vc9_mpglib">vc9_mpglib</a></strong></td><td>vc9_mpglib.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#vc9_mpglibWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('vc9_mpglib'); return false;">18</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#Solution"><span _locID="OverviewSolutionSpan">Решение</span></a></strong></td><td>vc9_lame.sln</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#SolutionWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('Solution'); return false;">2</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#app lame">app lame</a></strong></td><td>vc9_lame_lame.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#app mp3rtp">app mp3rtp</a></strong></td><td>vc9_lame_mp3rtp.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#app mp3x">app mp3x</a></strong></td><td>vc9_lame_mp3x.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#dll lame">dll lame</a></strong></td><td>vc9_libmp3lame_dll.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#lib decoder HIP">lib decoder HIP</a></strong></td><td>vc9_mpglib.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr><tr><td class="IconSuccessEncoded" /><td><strong><a href="#lib encoder LAME">lib encoder LAME</a></strong></td><td>vc9_libmp3lame.vcproj</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#">0</a></td></tr></table></div><h2 _locID="SolutionAndProjectsTitle">Решение и проекты</h2><div id="messages"><a name="vc9_libmp3lame" /><h3>vc9_libmp3lame</h3><table><tr id="vc9_libmp3lameHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="ErrorRowClassvc9_libmp3lame"><td class="IconErrorEncoded"><a name="vc9_libmp3lameError" /></td><td class="messageCell"><strong>vc9_libmp3lame.vcproj:
+        </strong><span>Значение не может быть неопределенным.
+Имя параметра: file</span></td></tr><tr name="ErrorRowClassvc9_libmp3lame"><td class="IconErrorEncoded"><a name="vc9_libmp3lameError" /></td><td class="messageCell"><strong>vc9_libmp3lame.vcproj:
+        </strong><span>Не удалось обновить проект.</span></td></tr><tr name="WarningRowClassvc9_libmp3lame"><td class="IconWarningEncoded"><a name="vc9_libmp3lameWarning" /></td><td class="messageCell"><strong>vc9_nasm.rules:
+        </strong><span>Semicolon is the only supported separator in MSBuild. Usage of any other separator for Custom Build Rule string properties is invalid after conversion.</span></td></tr><tr name="MessageRowHeaderShowvc9_libmp3lame"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="vc9_libmp3lameMessage" onclick="ToggleMessageVisibility('vc9_libmp3lame'); return false;">
+          Показать 2 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassvc9_libmp3lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_libmp3lameMessage" /></td><td class="messageCell"><strong>vc9_libmp3lame.vcproj:
+        </strong><span>Converting project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_libmp3lame.vcproj'.</span></td></tr><tr name="MessageRowClassvc9_libmp3lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_libmp3lameMessage" /></td><td class="messageCell"><strong>vc9_nasm.rules:
+        </strong><span>Converting 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_nasm.rules'.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidevc9_libmp3lame"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="vc9_libmp3lameMessage" onclick="ToggleMessageVisibility('vc9_libmp3lame'); return false;">
+          Скрыть 2 дополнительные сообщения
+        </a></td></tr></table><a name="vc9_libmp3lame_dll" /><h3>vc9_libmp3lame_dll</h3><table><tr id="vc9_libmp3lame_dllHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="ErrorRowClassvc9_libmp3lame_dll"><td class="IconErrorEncoded"><a name="vc9_libmp3lame_dllError" /></td><td class="messageCell"><strong>vc9_libmp3lame_dll.vcproj:
+        </strong><span>Значение не может быть неопределенным.
+Имя параметра: file</span></td></tr><tr name="ErrorRowClassvc9_libmp3lame_dll"><td class="IconErrorEncoded"><a name="vc9_libmp3lame_dllError" /></td><td class="messageCell"><strong>vc9_libmp3lame_dll.vcproj:
+        </strong><span>Не удалось обновить проект.</span></td></tr><tr name="WarningRowClassvc9_libmp3lame_dll"><td class="IconWarningEncoded"><a name="vc9_libmp3lame_dllWarning" /></td><td class="messageCell"><strong>vc9_nasm.rules:
+        </strong><span>Semicolon is the only supported separator in MSBuild. Usage of any other separator for Custom Build Rule string properties is invalid after conversion.</span></td></tr><tr name="MessageRowHeaderShowvc9_libmp3lame_dll"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="vc9_libmp3lame_dllMessage" onclick="ToggleMessageVisibility('vc9_libmp3lame_dll'); return false;">
+          Показать 2 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassvc9_libmp3lame_dll" style="display: none"><td class="IconInfoEncoded"><a name="vc9_libmp3lame_dllMessage" /></td><td class="messageCell"><strong>vc9_libmp3lame_dll.vcproj:
+        </strong><span>Converting project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_libmp3lame_dll.vcproj'.</span></td></tr><tr name="MessageRowClassvc9_libmp3lame_dll" style="display: none"><td class="IconInfoEncoded"><a name="vc9_libmp3lame_dllMessage" /></td><td class="messageCell"><strong>vc9_nasm.rules:
+        </strong><span>Converting 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_nasm.rules'.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidevc9_libmp3lame_dll"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="vc9_libmp3lame_dllMessage" onclick="ToggleMessageVisibility('vc9_libmp3lame_dll'); return false;">
+          Скрыть 2 дополнительные сообщения
+        </a></td></tr></table><a name="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcproj" /><h3>..\vc_solution\vc9_libmp3lame.vcproj</h3><table><tr id="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcprojHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="ErrorRowClassC:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcproj"><td class="IconErrorEncoded"><a name="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcprojError" /></td><td class="messageCell"><strong>:
+        </strong><span>Custom build rules file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_nasm.rules' was not found or failed to load.</span></td></tr><tr name="ErrorRowClassC:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcproj"><td class="IconErrorEncoded"><a name="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame.vcprojError" /></td><td class="messageCell"><strong>:
+        </strong><span>The following error has occurred during XML parsing:
+
+File: C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_libmp3lame.vcproj
+Line: 18
+Column: 4
+Error Message:
+Системная ошибка: -2147154664.
+
+The file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_libmp3lame.vcproj' has failed to load.</span></td></tr></table><a name="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcproj" /><h3>..\vc_solution\vc9_libmp3lame_dll.vcproj</h3><table><tr id="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcprojHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="ErrorRowClassC:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcproj"><td class="IconErrorEncoded"><a name="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcprojError" /></td><td class="messageCell"><strong>:
+        </strong><span>Custom build rules file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_nasm.rules' was not found or failed to load.</span></td></tr><tr name="ErrorRowClassC:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcproj"><td class="IconErrorEncoded"><a name="C:-Users-mikha-Documents-Qt-MEditor-lame-vc_solution-vc9_libmp3lame_dll.vcprojError" /></td><td class="messageCell"><strong>:
+        </strong><span>The following error has occurred during XML parsing:
+
+File: C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_libmp3lame_dll.vcproj
+Line: 18
+Column: 4
+Error Message:
+Системная ошибка: -2147154664.
+
+The file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_libmp3lame_dll.vcproj' has failed to load.</span></td></tr></table><a name="vc9_lame_mp3rtp" /><h3>vc9_lame_mp3rtp</h3><table><tr id="vc9_lame_mp3rtpHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>VCWebServiceProxyGeneratorTool is no longer supported. The tool has been removed from your project settings.</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3rtp') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseNASM\mp3rtp.exe' ('mp3rtp') in project configuration 'ReleaseNASM|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseNASM\app mp3rtp.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseNASM\mp3rtp.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseNASM\mp3rtp.exe') in project configuration 'ReleaseNASM|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3rtp') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseSSE2\mp3rtp.exe' ('mp3rtp') in project configuration 'ReleaseSSE2|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseSSE2\app mp3rtp.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseSSE2\mp3rtp.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseSSE2\mp3rtp.exe') in project configuration 'ReleaseSSE2|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3rtp') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\mp3rtp.exe' ('mp3rtp') in project configuration 'Debug|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\app mp3rtp.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\mp3rtp.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\mp3rtp.exe') in project configuration 'Debug|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3rtp') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Release\mp3rtp.exe' ('mp3rtp') in project configuration 'Release|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3rtp"><td class="IconWarningEncoded"><a name="vc9_lame_mp3rtpWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Release\app mp3rtp.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Release\mp3rtp.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Release\mp3rtp.exe') in project configuration 'Release|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="MessageRowHeaderShowvc9_lame_mp3rtp"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="vc9_lame_mp3rtpMessage" onclick="ToggleMessageVisibility('vc9_lame_mp3rtp'); return false;">
+          Показать 18 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>Converting project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_mp3rtp.vcproj'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3rtp" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3rtpMessage" /></td><td class="messageCell"><strong>vc9_lame_mp3rtp.vcproj:
+        </strong><span>Done converting to new project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_mp3rtp.vcxproj'.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidevc9_lame_mp3rtp"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="vc9_lame_mp3rtpMessage" onclick="ToggleMessageVisibility('vc9_lame_mp3rtp'); return false;">
+          Скрыть 18 дополнительные сообщения
+        </a></td></tr></table><a name="vc9_lame_mp3x" /><h3>vc9_lame_mp3x</h3><table><tr id="vc9_lame_mp3xHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>VCWebServiceProxyGeneratorTool is no longer supported. The tool has been removed from your project settings.</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3x') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseNASM\mp3x.exe' ('mp3x') in project configuration 'ReleaseNASM|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseNASM\app mp3x.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseNASM\mp3x.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseNASM\mp3x.exe') in project configuration 'ReleaseNASM|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3x') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseSSE2\mp3x.exe' ('mp3x') in project configuration 'ReleaseSSE2|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseSSE2\app mp3x.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseSSE2\mp3x.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseSSE2\mp3x.exe') in project configuration 'ReleaseSSE2|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3x') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\mp3x.exe' ('mp3x') in project configuration 'Debug|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\app mp3x.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\mp3x.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\mp3x.exe') in project configuration 'Debug|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app mp3x') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Release\mp3x.exe' ('mp3x') in project configuration 'Release|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_mp3x"><td class="IconWarningEncoded"><a name="vc9_lame_mp3xWarning" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Release\app mp3x.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Release\mp3x.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Release\mp3x.exe') in project configuration 'Release|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="MessageRowHeaderShowvc9_lame_mp3x"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="vc9_lame_mp3xMessage" onclick="ToggleMessageVisibility('vc9_lame_mp3x'); return false;">
+          Показать 18 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>Converting project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_mp3x.vcproj'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_mp3x" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_mp3xMessage" /></td><td class="messageCell"><strong>vc9_lame_mp3x.vcproj:
+        </strong><span>Done converting to new project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_mp3x.vcxproj'.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidevc9_lame_mp3x"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="vc9_lame_mp3xMessage" onclick="ToggleMessageVisibility('vc9_lame_mp3x'); return false;">
+          Скрыть 18 дополнительные сообщения
+        </a></td></tr></table><a name="vc9_lame_lame" /><h3>vc9_lame_lame</h3><table><tr id="vc9_lame_lameHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Attribute 'ProjectType' of 'vc9_lame_config' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Attribute 'Version' of 'vc9_lame_config' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Attribute 'ProjectType' of 'arch_nasm' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Attribute 'Version' of 'arch_nasm' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>VCWebServiceProxyGeneratorTool is no longer supported. The tool has been removed from your project settings.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Attribute 'ProjectType' of 'arch_x87' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Attribute 'Version' of 'arch_x87' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Attribute 'ProjectType' of 'arch_sse2' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Attribute 'Version' of 'arch_sse2' is not supported in this version and has been removed during conversion.</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app lame') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseNASM\lame.exe' ('lame') in project configuration 'ReleaseNASM|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseNASM\app lame.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseNASM\lame.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseNASM\lame.exe') in project configuration 'ReleaseNASM|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app lame') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseSSE2\lame.exe' ('lame') in project configuration 'ReleaseSSE2|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseSSE2\app lame.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\ReleaseSSE2\lame.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\ReleaseSSE2\lame.exe') in project configuration 'ReleaseSSE2|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app lame') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\lame.exe' ('lame') in project configuration 'Debug|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\app lame.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Debug\lame.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Debug\lame.exe') in project configuration 'Debug|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetName) ('app lame') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Release\lame.exe' ('lame') in project configuration 'Release|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetName) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="WarningRowClassvc9_lame_lame"><td class="IconWarningEncoded"><a name="vc9_lame_lameWarning" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>MSB8012: $(TargetPath) ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Release\app lame.exe') does not match the Linker's OutputFile property value 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\..\output\Release\lame.exe' ('C:\Users\mikha\Documents\Qt\MEditor\lame\output\Release\lame.exe') in project configuration 'Release|Win32'. This may cause your project to build incorrectly. To correct this, please make sure that $(TargetPath) property value matches the value specified in %(Link.OutputFile).</span></td></tr><tr name="MessageRowHeaderShowvc9_lame_lame"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="vc9_lame_lameMessage" onclick="ToggleMessageVisibility('vc9_lame_lame'); return false;">
+          Показать 18 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>Converting project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_lame.vcproj'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_lame_lame" style="display: none"><td class="IconInfoEncoded"><a name="vc9_lame_lameMessage" /></td><td class="messageCell"><strong>vc9_lame_lame.vcproj:
+        </strong><span>Done converting to new project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_lame.vcxproj'.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidevc9_lame_lame"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="vc9_lame_lameMessage" onclick="ToggleMessageVisibility('vc9_lame_lame'); return false;">
+          Скрыть 18 дополнительные сообщения
+        </a></td></tr></table><a name="vc9_mpglib" /><h3>vc9_mpglib</h3><table><tr id="vc9_mpglibHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="WarningRowClassvc9_mpglib"><td class="IconWarningEncoded"><a name="vc9_mpglibWarning" /></td><td class="messageCell"><strong>vc9_mpglib.vcproj:
+        </strong><span>VCWebServiceProxyGeneratorTool is no longer supported. The tool has been removed from your project settings.</span></td></tr><tr name="MessageRowHeaderShowvc9_mpglib"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="vc9_mpglibMessage" onclick="ToggleMessageVisibility('vc9_mpglib'); return false;">
+          Показать 18 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_mpglib.vcproj:
+        </strong><span>Converting project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_mpglib.vcproj'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_nasm.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_nasm.vsprops' for configuration 'ReleaseNASM|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Release|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_x87.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_x87.vsprops' for configuration 'Debug|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_lame_config.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_lame_config.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Converting propertysheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>arch_sse2.vsprops:
+        </strong><span>Done converting to new property sheet file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\arch_sse2.vsprops' for configuration 'ReleaseSSE2|Win32'.</span></td></tr><tr name="MessageRowClassvc9_mpglib" style="display: none"><td class="IconInfoEncoded"><a name="vc9_mpglibMessage" /></td><td class="messageCell"><strong>vc9_mpglib.vcproj:
+        </strong><span>Done converting to new project file 'C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\vc9_mpglib.vcxproj'.</span></td></tr><tr style="display: none" name="MessageRowHeaderHidevc9_mpglib"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="vc9_mpglibMessage" onclick="ToggleMessageVisibility('vc9_mpglib'); return false;">
+          Скрыть 18 дополнительные сообщения
+        </a></td></tr></table><a name="Solution" /><h3 _locID="ProjectDisplayNameHeader">Решение</h3><table><tr id="SolutionHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr name="WarningRowClassSolution"><td class="IconWarningEncoded"><a name="SolutionWarning" /></td><td class="messageCell"><strong>vc9_lame.sln:
+        </strong><span>Среде Visual Studio требуется внести в этот проект нефункциональные изменения, чтобы его можно было открывать в выпущенных версиях Visual Studio, которые новее Visual Studio 2010 с пакетом обновления 1 (SP1), без ущерба для поведения проекта.</span></td></tr><tr name="MessageRowHeaderShowSolution"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="SolutionMessage" onclick="ToggleMessageVisibility('Solution'); return false;">
+          Показать 2 дополнительные сообщения
+        </a></td></tr><tr name="MessageRowClassSolution" style="display: none"><td class="IconInfoEncoded"><a name="SolutionMessage" /></td><td class="messageCell"><strong>vc9_lame.sln:
+        </strong><span>Для файла была успешно создана резервная копия C:\Users\mikha\Documents\Qt\MEditor\lame\vc_solution\Backup\vc9_lame.sln</span></td></tr><tr name="MessageRowClassSolution" style="display: none"><td class="IconInfoEncoded"><a name="SolutionMessage" /></td><td class="messageCell"><strong>vc9_lame.sln:
+        </strong><span>Перенос решения успешно завершен</span></td></tr><tr style="display: none" name="MessageRowHeaderHideSolution"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="SolutionMessage" onclick="ToggleMessageVisibility('Solution'); return false;">
+          Скрыть 2 дополнительные сообщения
+        </a></td></tr></table><a name="app lame" /><h3>app lame</h3><table><tr id="app lameHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">app lame сообщения не зарегистрированы.
+                  </td></tr></table><a name="app mp3rtp" /><h3>app mp3rtp</h3><table><tr id="app mp3rtpHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">app mp3rtp сообщения не зарегистрированы.
+                  </td></tr></table><a name="app mp3x" /><h3>app mp3x</h3><table><tr id="app mp3xHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">app mp3x сообщения не зарегистрированы.
+                  </td></tr></table><a name="dll lame" /><h3>dll lame</h3><table><tr id="dll lameHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">dll lame сообщения не зарегистрированы.
+                  </td></tr></table><a name="lib decoder HIP" /><h3>lib decoder HIP</h3><table><tr id="lib decoder HIPHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">lib decoder HIP сообщения не зарегистрированы.
+                  </td></tr></table><a name="lib encoder LAME" /><h3>lib encoder LAME</h3><table><tr id="lib encoder LAMEHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Сообщение</th></tr><tr><td class="IconInfoEncoded" /><td class="messageCell" _locID="NoMessagesRow">lib encoder LAME сообщения не зарегистрированы.
+                  </td></tr></table></div></div></body></html>
