@@ -1,0 +1,10 @@
+^D:\PROGRAMMING\BOOST\MATH\CMAKEBUILD\CMAKEFILES\42BFEA15EB316CAC67ABD390D68762FB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Programming/Boost/math -BD:/Programming/Boost/math/CMakeBuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Programming/Boost/math/CMakeBuild/boost_math.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

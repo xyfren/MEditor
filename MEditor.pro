@@ -12,12 +12,10 @@ CONFIG += c++17 cmdline
 # QML_IMPORT_MAJOR_VERSION = 1
 
 
-INCLUDEPATH += $$PWD/lame/include
-INCLUDEPATH += $$PWD/opus/include
-INCLUDEPATH += $$PWD/Boost/math/include
+INCLUDEPATH += $$PWD/libs/lame/include
+INCLUDEPATH += $$PWD/libs/Boost/math/include
 
-LIBS += -L$$PWD/lame/lib -llibmp3lame
-LIBS += -L$$PWD/opus/build/ -lopus
+LIBS += -L$$PWD/libs/lame/lib -llibmp3lame
 
 # win32 {
     # QMAKE_POST_LINK += copy /Y \"$$PWD/lame/lib/libmp3lame.dll\" \"$$OUT_PWD/\"
